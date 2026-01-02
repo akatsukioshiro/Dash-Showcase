@@ -4,19 +4,24 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
-import Dashboard from "@/pages/dashboard";
-import Gallery from "@/pages/gallery";
-import SettingsPage from "@/pages/settings";
+import Home from "@/pages/home";
+import Domains from "@/pages/domains";
+import Products from "@/pages/products";
+import About from "@/pages/about";
+import Team from "@/pages/team";
+import Contact from "@/pages/contact";
 import Layout from "@/components/layout";
 
 function Router() {
   return (
     <Layout>
       <Switch>
-        <Route path="/" component={Dashboard}/>
-        <Route path="/analytics" component={Dashboard}/> {/* Placeholder reuse */}
-        <Route path="/gallery" component={Gallery}/>
-        <Route path="/settings" component={SettingsPage}/>
+        <Route path="/" component={Home}/>
+        <Route path="/domains" component={Domains}/>
+        <Route path="/products" component={Products}/>
+        <Route path="/about" component={About}/>
+        <Route path="/team" component={Team}/>
+        <Route path="/contact" component={Contact}/>
         <Route component={NotFound} />
       </Switch>
     </Layout>
